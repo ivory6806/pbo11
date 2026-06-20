@@ -1,4 +1,4 @@
-package com.mycompany.praktikum9;
+package com.mycompany.praktikum;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.io.*;
